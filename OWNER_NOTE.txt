@@ -1,0 +1,27 @@
+One year ago today, 14 March 2025, my manager publicly attacked my character in a team chat. 
+Not because of a performance failure, but because I asked a question about transparency.
+
+What followed was textbook DARVO:
+- Deny: I was accused of "sowing division" for seeking transparency.
+- Attack: My medical-grade remote work (GBS) was framed as a barrier to team spirit.
+- Reverse Victim and Offender: Personal "exhaustion" was used to evade accountability.
+
+I filed a formal complaint 3 days later because silence is consent to a toxic culture.
+
+Today, I’m releasing the full 18-month anonymized documentation—emails, chat logs, and HR files—as a research dataset for anyone studying psychological safety.
+
+The evidence is public: https://github.com/warotm/psych_safety_aus_workplace
+(Licensed CC-BY-NC-SA 4.0 for research use)
+
+What I learned:
+- Good work doesn't always protect you from bad management.
+- Bureaucracy often prioritizes forms over human needs.
+- Bystander silence is a survival mechanism; fear keeps people from speaking up.
+- Your integrity is worth the professional cost.
+
+To my partner, friends, and family who stood by me when I chose truth over comfort: Thank you.
+This dataset exists so the next person doesn’t have to pay this price alone.
+
+The data is public, the lesson is learned, and I am stronger than I ever thought I could be.
+
+#PsychologicalSafety #WorkplaceCulture #DARVO #HR #Leadership
